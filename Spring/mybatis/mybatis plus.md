@@ -62,7 +62,7 @@ class UserInfoMapperTest {
 
 ![](assets/mybatis%20plus/file-20260324215619536.png)
 
-可以写出以下测试代码
+测试代码
 
 ```java
 @SpringBootTest  
